@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F6F5F2">
+<title>브이투틴트 V2TINT — 홈페이지 시안 A·B</title>
+<meta name="description" content="브이투틴트(V2TINT) 홈페이지 무료 시안 두 가지 — A안 다크 쇼룸, B안 라이트 에디토리얼.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F6F5F2'/%3E%3Cpath d='M4 6h5.6L16 16.4 22.4 6H28l-8.4 15H12.4z' fill='%23141517'/%3E%3Cpath d='M16 15.4 25.4 27H6.6z' fill='%23D7191F'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Pretendard";font-weight:45 920;font-display:swap;src:url("assets/fonts/pretendard-variable.woff2") format("woff2")}
+@font-face{font-family:"Gowun Batang";font-weight:700;font-display:swap;src:url("assets/fonts/gowun-batang-700.woff2") format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url("assets/fonts/barlow-condensed-600.woff2") format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url("assets/fonts/barlow-condensed-700.woff2") format("woff2")}
+:root{--bg:#F6F5F2;--ink:#141517;--muted:#5B5F65;--dim:#8B8E93;--line:#DFDDD6;--line-2:#C8C5BC;--red:#D7191F;--f-h:"Gowun Batang","Pretendard",serif;--f-b:"Pretendard","Apple SD Gothic Neo",sans-serif;--f-n:"Barlow Condensed","Pretendard",sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-b);font-size:16px;line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,p,ul{margin:0;padding:0}
+ul{list-style:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+.hd{border-bottom:1px solid var(--line)}
+.hd-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.logo{display:inline-flex;align-items:center;gap:9px;text-decoration:none}
+.logo .wm{display:inline-flex;align-items:baseline;gap:7px;font-family:var(--f-n);font-weight:700;font-size:30px;line-height:1}
+.logo .v2{color:var(--red)}
+.logo .mark{width:20px;height:25px}
+.hd .meta{font-size:12.5px;color:var(--muted);letter-spacing:.01em;text-align:right}
+.hero{padding:clamp(44px,6vw,84px) 0 clamp(28px,3vw,40px)}
+.kicker{display:flex;align-items:center;gap:12px;font-family:var(--f-n);font-weight:600;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--red)}
+.kicker::before{content:"";width:26px;height:1px;background:var(--red)}
+h1{margin-top:20px;font-family:var(--f-h);font-weight:700;font-size:clamp(38px,5vw,68px);line-height:1.18;letter-spacing:-.02em}
+.lead{margin-top:20px;max-width:620px;font-size:16.5px;line-height:1.82;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px);padding-bottom:clamp(48px,6vw,84px)}
+.card{border:1px solid var(--ink);background:#fff;display:flex;flex-direction:column}
+.card .shot{display:block;overflow:hidden;border-bottom:1px solid var(--ink);background:#111}
+.card .shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.card:hover .shot img{transform:scale(1.025)}
+.card .body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.card .no{display:flex;align-items:center;gap:10px;font-family:var(--f-n);font-weight:600;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.card .no i{font-style:normal;color:var(--dim);letter-spacing:.1em}
+.card h2{margin-top:12px;font-family:var(--f-h);font-weight:700;font-size:clamp(24px,2.4vw,32px);line-height:1.3;letter-spacing:-.015em}
+.card h2 a{text-decoration:none}
+.card h2 a:hover{color:var(--red)}
+.card > .body > p{margin-top:12px;font-size:14.5px;line-height:1.78;color:var(--muted)}
+.card ul{margin-top:16px;border-top:1px solid var(--line)}
+.card li{position:relative;padding:9px 0 9px 14px;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.6;color:#2B2D31}
+.card li::before{content:"";position:absolute;left:0;top:17px;width:6px;height:1.5px;background:var(--red)}
+.card .links{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.go{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 22px;background:var(--ink);color:#fff;font-weight:700;font-size:15px;text-decoration:none;transition:background .2s}
+.go:hover{background:var(--red)}
+.sub{font-size:12.5px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line-2);padding-bottom:2px}
+.sub:hover{color:var(--ink);border-color:var(--ink)}
+.swatches{display:flex;gap:6px;margin-left:auto}
+.swatches i{display:block;width:14px;height:14px;border:1px solid rgba(0,0,0,.18)}
+.ft{border-top:1px solid var(--ink);padding:28px 0 44px}
+.ft-info{display:flex;flex-wrap:wrap;gap:5px 22px;font-size:12.5px;color:var(--muted);line-height:1.7}
+.ft-info b{color:#2B2D31;font-weight:600;margin-right:6px}
+.ft p.note{margin-top:14px;font-size:11.5px;color:var(--dim);line-height:1.7;max-width:800px}
+.ft .copy{margin-top:18px;font-family:var(--f-n);font-size:12px;letter-spacing:.16em;color:var(--dim);text-transform:uppercase}
+@media (max-width:860px){
+  .cards{grid-template-columns:minmax(0,1fr)}
+  .hd .meta{font-size:11.5px}
+  .hd-in{height:62px}
+  .card .body{padding:20px 18px 22px}
+}
+</style>
+</head>
+<body>
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="logo" href="index.html" aria-label="V2 TINT 시안 목록">
+      <span class="wm"><span class="v2">V2</span><span>TINT</span></span>
+      <svg class="mark" viewBox="0 0 24 30" aria-hidden="true"><path fill="#141517" d="M1 2h5.4L12 12.4 17.6 2H23l-8.4 16H9.4z"/><path fill="#D7191F" d="M12 15.2 21.6 29H3.4z"/></svg>
+    </a>
+    <span class="meta">브이투틴트 홈페이지 무료 시안 · 2026.12.23</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">V2TINT — Website Proposal</p>
+    <h1>두 가지 시안.</h1>
+    <p class="lead">같은 사실과 실제 사진으로, 완전히 다른 무드의 두 안을 만들었습니다. A안은 어둡고 정밀한 쇼룸, B안은 밝고 직관적인 에디토리얼입니다. 마음에 드는 쪽을 골라 주세요.</p>
+  </section>
+
+  <section class="cards" aria-label="시안 목록">
+    <article class="card">
+      <a class="shot" href="a/" aria-label="시안 A 열기"><img src="screenshots/thumb-a.jpg" width="1000" height="625" alt="시안 A 첫 화면 — 어두운 실내 베이의 테슬라와 큼직한 흰 타이포"></a>
+      <div class="body">
+        <p class="no">시안 A <i>— Dark Showroom</i></p>
+        <h2><a href="a/">다크 쇼룸 · 정밀 테크닉 &amp; 신뢰</a></h2>
+        <p>딥 차콜 배경 + V2 레드 10%. 실내 베이의 테슬라를 전면에 두고, 무료 신차검수(25~30항목)·1인 대표 책임 시공·시공 7단계·브랜드 매트릭스·리뷰 834를 정면으로 밀었습니다.</p>
+        <ul>
+          <li>첫 화면: 테슬라 히어로 + 카톡 상담·방문상담 예약 버튼 2개</li>
+          <li>검수 항목 아코디언 · 실제 발견 사례 4건 · 사장님 그대로의 한 문장</li>
+          <li>테슬라 참고가 표 · 필름 브랜드 매트릭스 · 시공 과정 타임라인</li>
+          <li>리뷰 키워드 그래프 · 유튜브 @v2tint · FAQ · 지도</li>
+        </ul>
+        <div class="links">
+          <a class="go" href="a/">시안 A 열기 →</a>
+          <span class="swatches" aria-hidden="true"><i style="background:#0B0C0E"></i><i style="background:#F4F3EF"></i><i style="background:#D7191F"></i></span>
+          <a class="sub" href="screenshots/a-mobile-view.png">모바일 캡처</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <a class="shot" href="b/" aria-label="시안 B 열기"><img src="screenshots/thumb-b.jpg" width="1000" height="625" alt="시안 B 첫 화면 — 크림 화이트 배경의 세리프 제목과 가격 표"></a>
+      <div class="body">
+        <p class="no">시안 B <i>— Light Editorial</i></p>
+        <h2><a href="b/">라이트 에디토리얼 · 투명한 가격 &amp; 즉시 상담</a></h2>
+        <p>크림 화이트 배경 + 잉크 타이포 + 세리프 제목. 첫 화면부터 테슬라 이벤트 참고가를 표로 보여 주고, 필름 17종 필터 비교와 무료 신차검수 체크리스트를 미리 공개합니다.</p>
+        <ul>
+          <li>첫 화면: 세리프 제목 + 7줄 참고가 표 + 카톡 상담 버튼</li>
+          <li>가격·패키지 표 + 이벤트 구성 안내 + 신차패키지 4단</li>
+          <li>필름 17종 인터랙티브 필터(썬팅 10 · PPF 3 · 유리막·가죽 4)</li>
+          <li>무료 신차검수 체크리스트 미리보기 · 후기 키워드 막대그래프 · 지도 · FAQ</li>
+        </ul>
+        <div class="links">
+          <a class="go" href="b/">시안 B 열기 →</a>
+          <span class="swatches" aria-hidden="true"><i style="background:#F6F5F2"></i><i style="background:#141517"></i><i style="background:#D7191F"></i></span>
+          <a class="sub" href="screenshots/b-mobile-view.png">모바일 캡처</a>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-info">
+      <span><b>상호</b>브이투틴트 (V2TINT)</span>
+      <span><b>대표</b>장성희</span>
+      <span><b>주소</b>경기 화성시 만세구 남양읍 역골동로 41, 1층 101호</span>
+      <span><b>전화</b>010-9648-0784</span>
+      <span><b>상담</b>카카오톡 1:1 · 네이버 예약(방문상담 무료)</span>
+    </div>
+    <p class="note">시안 공통: 영업시간은 채널별 표기가 달라 “월~금 09:00–19:00 · 토 09:00–13:00 (확인 후 확정)”으로 임시 표기했습니다. 사진은 브이투틴트가 공개한 실제 매장·시공 사진만 사용했으며, 지도는 © OpenStreetMap contributors 데이터를 이미지로 담았습니다. 가격은 “테슬라 2026 가을 이벤트 참고가”로 명시했습니다.</p>
+    <p class="copy">© 2026 V2TINT — Hwaseong Namyang</p>
+  </div>
+</footer>
+</body>
+</html>
