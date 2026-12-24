@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>브이투틴트 V2TINT | 화성 남양 틴팅·신차패키지, 작업 기록</title>
+<meta name="description" content="네이버 별점 5.0, 리뷰 834. 화성 남양에서 대표 혼자 하루 한두 대만 시공하는 틴팅·신차패키지 전문점. 신차검수 무료.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62,500..800&display=swap">
+<style>
+:root{--ink:#111214;--paper:#ffffff;--line:#d5d8d9;--red:#d7191f;--mid:#5c5f61;--shade:#f3f4f4;--pad:clamp(20px,4.6vw,72px);--gap:clamp(96px,12vw,184px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px;-webkit-text-size-adjust:100%}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none;padding:0}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+h1,h2{font-weight:800;letter-spacing:-.05em;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(34px,4.5vw,66px)}
+h3{font-weight:700;letter-spacing:-.03em;line-height:1.3}
+.num{font-family:Archivo,"Pretendard Variable",Pretendard,sans-serif;font-stretch:62%;font-weight:700;letter-spacing:-.025em;line-height:.8;font-variant-numeric:lining-nums tabular-nums}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;background:var(--red);color:#fff;font-weight:700;font-size:17px;letter-spacing:-.02em;transition:background .18s}
+.btn:hover{background:#b51218}
+.link{font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.link:hover{text-decoration-thickness:2px}
+[data-slot]{position:relative;overflow:hidden;background:#1b1d20}
+[data-slot] .art,[data-slot]>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+[data-slot] figcaption{position:absolute;left:14px;bottom:10px;font-size:12.5px;color:#fff;opacity:.72}
+section{padding:0 var(--pad);margin-top:var(--gap)}
+
+.head{position:sticky;top:0;z-index:20;background:var(--paper);display:flex;align-items:center;gap:36px;height:72px;padding:0 var(--pad);border-bottom:1px solid var(--ink)}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.03em;display:flex;align-items:center;gap:7px}
+.logo .mark{width:15px;height:19px}
+.logo small{font-size:14px;font-weight:500;color:var(--mid);margin-left:4px}
+.head nav{margin-left:auto;display:flex;gap:30px;font-size:16px;font-weight:500}
+.head nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.head .tel{font-weight:700}
+
+/* 첫 화면: 목차 */
+.hero{margin-top:0;display:grid;grid-template-columns:5fr 7fr}
+.hero .say{padding:clamp(28px,3.6vw,56px) clamp(24px,3vw,48px) clamp(28px,3vw,44px) 0;display:flex;flex-direction:column;border-right:1px solid var(--line)}
+.hero h1{font-size:clamp(42px,5vw,80px);letter-spacing:-.06em;line-height:1.06}
+.hero .trust{margin-top:26px;font-size:18px;line-height:1.6}
+.hero .trust b{font-weight:700}
+.hero .acts{margin-top:auto;padding-top:36px}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
+.toc li+li{border-top:1px solid var(--line)}
+.toc a{display:grid;grid-template-columns:minmax(190px,2.4fr) 3fr 84px;align-items:center;gap:24px;padding:clamp(16px,1.9vw,28px) 0 clamp(16px,1.9vw,28px) clamp(24px,3vw,48px)}
+.toc .num{font-size:clamp(84px,9.4vw,150px);transition:color .15s}
+.toc strong{display:block;font-size:21px;letter-spacing:-.03em;line-height:1.35}
+.toc small{display:block;font-size:15px;color:var(--mid)}
+.toc em{font-style:normal;font-weight:600;font-size:15px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;white-space:nowrap;justify-self:end}
+.toc a:hover .num{color:var(--red)}
+.field{border-top:1px solid var(--ink);margin:0 var(--pad);padding:22px 0 0;display:grid;grid-template-columns:5fr 7fr;align-items:start}
+.field p{font-size:15px;color:var(--mid);line-height:1.6;padding-right:24px}
+.field .cells{padding-left:clamp(24px,3vw,48px)}
+.cells svg{display:block;width:100%}
+
+/* 아카이브 */
+.arch-top{display:grid;grid-template-columns:5fr 7fr;align-items:end;gap:0;margin-bottom:clamp(30px,3.4vw,52px)}
+.arch-top p{padding-left:clamp(24px,3vw,48px)}
+.arch{display:grid;grid-template-columns:5fr 7fr;border-top:1px solid var(--ink)}
+.side{position:sticky;top:72px;align-self:start;padding:0 clamp(24px,3vw,48px) 0 0}
+.filter{display:block}
+.filter button{font:inherit;color:inherit;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;font-size:19px;font-weight:600;letter-spacing:-.03em;text-align:left}
+.filter button span{font-size:22px;line-height:1}
+.filter button:hover{background:var(--shade)}
+.filter button[aria-pressed=true]{color:var(--red)}
+.side figure{aspect-ratio:16/10;margin-top:24px}
+.rows{border-left:1px solid var(--line);min-height:560px}
+.rec a{display:grid;grid-template-columns:minmax(0,4.4fr) minmax(0,4.6fr) 118px;gap:20px;align-items:center;padding:15px 0 15px clamp(24px,3vw,48px);border-bottom:1px solid var(--line);min-height:86px;transition:background .15s}
+.rec a:hover{background:var(--shade)}
+.rec h3{font-size:19px}
+.rec h3 small{display:block;font-size:14px;font-weight:400;color:var(--mid);letter-spacing:0}
+.rec p{font-size:15.5px;line-height:1.45;color:#2f3337}
+.rec svg{display:block;width:100%}
+.rec .vlt{font-size:13px;color:var(--mid);text-align:center;margin-top:3px;font-variant-numeric:tabular-nums}
+.rows .foot{padding:22px 0 0 clamp(24px,3vw,48px);display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.btn-line{font:inherit;font-weight:700;font-size:16px;cursor:pointer;min-height:52px;padding:0 24px;border:1px solid var(--ink);background:#fff;color:var(--ink)}
+.btn-line:hover{background:var(--shade)}
+.btn-line[hidden]{display:none}
+
+/* 키워드 */
+.words{background:var(--ink);color:var(--paper);padding-block:clamp(80px,9vw,140px);margin-top:calc(var(--gap) + 40px)}
+.words header{display:grid;grid-template-columns:7fr 5fr;gap:24px;align-items:end;margin-bottom:clamp(48px,5.4vw,84px)}
+.words header p{color:#b9bcbe}
+.word{display:grid;grid-template-columns:clamp(110px,17vw,250px) minmax(0,1fr) clamp(76px,9vw,140px);gap:24px;align-items:center;padding:clamp(13px,1.4vw,20px) 0}
+.word h3{font-size:clamp(30px,4.2vw,62px);font-weight:800;letter-spacing:-.06em;line-height:1}
+.word .num{font-size:clamp(44px,5.4vw,82px);text-align:right}
+
+/* 과정 */
+.steps-top{display:grid;grid-template-columns:5fr 7fr;gap:0;align-items:end;margin-bottom:clamp(40px,4.6vw,72px)}
+.steps{display:grid;grid-template-columns:1fr 1.9fr 1fr 1.35fr 1fr;gap:0;align-items:end}
+.step{padding-right:20px;display:flex;flex-direction:column}
+.step .pics{display:flex;gap:10px;align-items:flex-end}
+.step .pics figure{flex:1;min-width:0}
+.step:nth-child(1) figure{aspect-ratio:1}
+.step:nth-child(2) figure{aspect-ratio:3/4}.step:nth-child(2) figure+figure{aspect-ratio:1}
+.step:nth-child(3) figure{aspect-ratio:4/5}
+.step:nth-child(4) figure{aspect-ratio:3/4}
+.step:nth-child(5) figure{aspect-ratio:1}
+.step .mark{height:1px;background:var(--ink);margin:22px -20px 20px 0;position:relative}
+.step:last-child .mark{margin-right:0}
+.step .mark::before{content:"";position:absolute;left:0;top:-5px;width:11px;height:11px;background:var(--ink)}
+.step .txt{min-height:150px}
+.step h3{font-size:22px;margin-bottom:4px}
+.step p{font-size:16px;color:#3d4043;line-height:1.55}
+
+/* 채널 보관함 */
+.tube{background:var(--ink);color:#fff;padding-block:clamp(80px,9vw,140px)}
+.tube h2{margin-bottom:clamp(36px,4vw,60px)}
+.tube .grid{display:grid;grid-template-columns:5fr 7fr;align-items:start}
+.chan{border-top:1px solid #fff;margin-right:clamp(24px,3vw,48px)}
+.chan li{border-bottom:1px solid #3a3e42}
+.chan li>*{display:grid;grid-template-columns:1fr auto;gap:2px 20px;padding:15px 0;line-height:1.45}
+.chan b{font-size:19px;letter-spacing:-.03em}
+.chan small{color:#b9bcbe;font-size:14.5px}
+.chan em{font-style:normal;font-size:15px;align-self:center;grid-row:1/3;grid-column:2;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.chan p em{text-decoration:none;color:#b9bcbe}
+.chan a:hover b{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.clips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 10px;padding-left:clamp(24px,3vw,48px)}
+.clip figure{aspect-ratio:3/4}
+.clip.big{grid-column:1/-1}
+.clip.big figure{aspect-ratio:16/8}
+.clip h3{font-size:15px;font-weight:500;margin-top:10px;letter-spacing:-.02em}
+.clip.big h3{font-size:19px;font-weight:600}
+.clip a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.clip figure::after{content:"";position:absolute;right:14px;bottom:12px;border-left:16px solid #fff;border-block:10px solid transparent}
+
+/* 브랜드 */
+.brands{display:grid;grid-template-columns:5fr 7fr}
+.brands dl{border-top:1px solid var(--ink);margin-left:clamp(24px,3vw,48px)}
+.brands dl div{display:grid;grid-template-columns:3fr 5fr;gap:20px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line)}
+.brands dt{font-size:clamp(20px,1.9vw,27px);font-weight:700;letter-spacing:-.045em;line-height:1.3}
+.brands dd{margin:0;font-size:16px;color:#3d4043}
+
+/* 오시는 길 */
+.visit{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:end}
+.visit .out{grid-column:1/9;aspect-ratio:16/10;margin-left:calc(var(--pad)*-1)}
+.visit .txt{grid-column:9/13}
+.visit .txt h2{margin-bottom:28px}
+.visit dl{border-top:1px solid var(--ink);margin-bottom:26px}
+.visit dl div{padding:13px 0;border-bottom:1px solid var(--line)}
+.visit dd small{display:block;font-weight:400;font-size:14px;color:var(--mid)}
+.visit dt{font-size:14px;color:var(--mid)}
+.visit dd{margin:0;font-weight:600;font-size:18px;line-height:1.5}
+.visit .txt .acts{flex-direction:column;align-items:flex-start}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:5fr 7fr;gap:0;align-items:start}
+.faq h2{position:sticky;top:104px}
+.faq>div{border-top:1px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:21px 4px 21px 0;font-weight:700;font-size:19px;letter-spacing:-.03em;line-height:1.4}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--ink);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(3px) rotate(-135deg)}
+.faq details p{padding:0 72px 26px 0;max-width:44em}
+
+footer{margin-top:var(--gap);background:var(--ink);color:var(--paper);padding:clamp(72px,8vw,120px) var(--pad) 48px}
+footer h2{margin-bottom:36px}
+footer .info{margin-top:clamp(72px,8vw,120px);display:flex;flex-wrap:wrap;gap:10px 36px;font-size:14.5px;color:#b9bcbe}
+footer .info b{color:var(--paper)}
+footer .info nav{margin-left:auto;display:flex;gap:24px}
+footer .info a:hover{color:#fff}
+.bar{position:fixed;inset:auto 0 0;z-index:30;display:flex;align-items:center;gap:28px;background:#fff;border-top:1px solid var(--ink);padding:0 0 0 var(--pad);height:60px;font-size:15.5px;transform:translateY(110%);transition:transform .28s;visibility:hidden}
+.bar.on{transform:none;visibility:visible}
+.bar p{margin-right:auto}
+.bar .btn{align-self:stretch;min-height:0;padding:0 40px}
+
+@media (max-width:1080px){
+  .head nav a:not(.tel){display:none}
+  .toc a{grid-template-columns:minmax(130px,1.4fr) 2fr}.toc em{display:none}
+  .rec a{grid-template-columns:minmax(0,1fr) 110px}.rec p{grid-column:1}.rec .pane{grid-column:2;grid-row:1/3}
+  .clips{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  body{font-size:16px}
+  .head{height:58px}
+  html{scroll-padding-top:74px}
+  .hero,.field,.arch-top,.arch,.tube .grid,.brands,.faq,.steps-top,.words header{grid-template-columns:minmax(0,1fr)}
+  .hero .say{padding:26px 0 24px;border:0;border-bottom:1px solid var(--ink)}
+  .hero h1{font-size:clamp(40px,11.6vw,64px)}
+  .hero .trust{margin-top:16px;font-size:16.5px}
+  .hero .acts{padding-top:22px;gap:14px 24px}.hero .btn{width:100%}
+  .toc a{grid-template-columns:136px 1fr;gap:14px;padding:15px 0}
+  .toc .num{font-size:76px}.toc strong{font-size:18px}
+  .field .cells{padding:0;order:-1;margin-bottom:14px}.field p{padding:0}
+  .arch-top{gap:14px}.arch-top p{padding:0}
+  .side{position:static;padding:0}
+  .filter{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}
+  .filter button{font-size:16.5px;padding:13px 0;align-items:center}
+  .side figure{margin:18px 0 0}
+  .rows{border:0;min-height:0;margin-top:8px}
+  .rec a{padding:15px 0;gap:4px 16px;grid-template-columns:minmax(0,1fr) 96px}
+  .rows .foot{padding-left:0}
+  .words{margin-top:var(--gap)}
+  .steps-top{gap:16px}
+  .word{grid-template-columns:1fr auto;gap:10px 16px;padding:18px 0}
+  .word .cells{grid-column:1/-1;order:3}
+  .steps{display:block;position:relative}
+  .steps::before{content:"";position:absolute;left:5px;top:10px;bottom:150px;width:1px;background:var(--ink)}
+  .step{flex-direction:column-reverse;padding:0 0 48px 30px;position:relative}
+  .step .mark{position:absolute;left:0;top:8px;margin:0;height:0}
+  .step .mark::before{top:0}
+  .step .txt{min-height:0;margin-bottom:16px}
+  .step:nth-child(n) figure{aspect-ratio:4/3}
+  .step:nth-child(2) .pics figure{aspect-ratio:3/4}
+  .step:nth-child(5){padding-bottom:0}
+  .chan{margin:0 0 40px}.clips{padding:0}
+  .clip.big figure{aspect-ratio:16/10}
+  .brands h2{margin-bottom:26px}.brands dl{margin:0}.brands dl div{grid-template-columns:minmax(0,1fr);gap:0;padding:13px 0}
+  .visit .out,.visit .txt{grid-column:1/-1}
+  .visit .out{margin-right:calc(var(--pad)*-1);aspect-ratio:4/3}
+  .faq h2{position:static;margin-bottom:24px}
+  .faq summary{font-size:17.5px}.faq details p{padding-right:0}
+  footer{padding-bottom:112px}
+  footer .info{flex-direction:column}
+  footer .info nav{margin:12px 0 0}
+  .bar{height:auto;padding:0;gap:0;padding-bottom:env(safe-area-inset-bottom)}
+  .bar p,.bar .visitlink{display:none}
+  .bar .call{padding:0 30px;font-weight:600}.bar .btn{flex:1;min-height:56px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="head">
+  <a class="logo" href="#top">V2TINT<svg class="mark" viewBox="0 0 24 30" aria-hidden="true"><path fill="currentColor" d="M1 2h5.4L12 12.4 17.6 2H23l-8.4 16H9.4z"/><path fill="#d7191f" d="M12 15.2 21.6 29H3.4z"/></svg><small>브이투틴트</small></a>
+  <nav aria-label="주요 메뉴"><a href="#archive">작업 기록</a><a href="#steps">신차검수</a><a href="#channels">영상·블로그</a><a href="#visit">오시는 길</a><a class="tel" href="tel:010-9648-0784">010-9648-0784</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="say">
+    <h1>화성 남양<br>틴팅샵의<br>작업 기록</h1>
+    <p class="trust"><b>네이버 ★5.0, 리뷰 834, 신차검수 무료.</b><br>틴팅, PPF, 신차패키지를 대표 한 사람이 끝까지 맡습니다.</p>
+    <div class="acts" id="heroacts"><a class="btn" href="https://pf.kakao.com/_xlPwyxj/chat" target="_blank" rel="noopener">카카오톡 1:1 상담</a><a class="link" href="https://m.booking.naver.com/booking/5/bizes/622129/items/4202228" target="_blank" rel="noopener">네이버 방문상담 예약</a></div>
+  </div>
+  <ol class="toc">
+      <li><a href="https://m.place.naver.com/place/1333435410/review/visitor" target="_blank" rel="noopener"><span class="num">834</span><span><strong>네이버 리뷰</strong><small>방문자 168, 블로그 665</small></span><em>리뷰 읽기</em></a></li>
+      <li><a href="https://blog.naver.com/bikeboyz" target="_blank" rel="noopener"><span class="num">573</span><span><strong>블로그 글</strong><small>차종별 시공 과정과 검수 후기</small></span><em>블로그 보기</em></a></li>
+      <li><a href="https://www.youtube.com/@v2tint" target="_blank" rel="noopener"><span class="num">125</span><span><strong>유튜브 영상</strong><small>시공 현장과 마감</small></span><em>영상 보기</em></a></li>
+      <li><a href="https://m.oh-car.co.kr/goods/shop.php?scmNo=557" target="_blank" rel="noopener"><span class="num">82</span><span><strong>오늘의카 후기</strong><small>작업 글도 함께 볼 수 있습니다</small></span><em>작업 글 보기</em></a></li>
+  </ol>
+</section>
+<div class="field"><p>네이버 리뷰 834개를 한 칸에 하나씩 그렸습니다.</p><div class="cells" id="field" role="img" aria-label="리뷰 834건을 칸 834개로 나타낸 그림"></div></div>
+
+<section id="archive">
+  <div class="arch-top"><h2>어떤 차에<br>무엇을 했나</h2><p>공개된 작업 글에서 <span id="total"></span>건을 옮겼습니다. 누르면 원문이 열립니다.</p></div>
+  <div class="arch">
+    <div class="side">
+      <div class="filter" id="filter" role="group" aria-label="작업 종류"></div>
+      <!-- 실제 시공 사진 교체 슬롯: 고른 분류에 따라 archive-all / archive-tint / archive-inspect / archive-ppf / archive-shade / archive-tesla (16:10) -->
+      <div id="preview"></div>
+    </div>
+    <div class="rows"><div id="rows" aria-live="polite"></div><div class="foot"><button class="btn-line" type="button" id="more">더 보기</button><a class="link" href="https://blog.naver.com/bikeboyz" target="_blank" rel="noopener">블로그에서 전체 기록 보기</a></div></div>
+  </div>
+</section>
+
+<section class="words" id="words">
+  <header><h2>손님들이 리뷰에<br>고른 말</h2><p>네이버 방문자 리뷰의 키워드 상위 다섯 개입니다. 한 칸이 한 번 선택된 횟수예요.</p></header>
+  <div id="wordlist"></div>
+</section>
+
+<section id="steps">
+  <div class="steps-top"><h2>차가 들어와서<br>나갈 때까지</h2><p>검수에만 1~2시간을 씁니다. 신차패키지나 틴팅을 맡기시면 검수는 무료이고, 확인한 부분은 사진으로 바로 보내드립니다.</p></div>
+  <!-- 실제 시공 사진 교체 슬롯: 과정 사진 6장 -->
+  <ol class="steps">
+    <li class="step"><div class="pics"><figure data-slot="step-delivery" data-art="carrier" data-alt="탁송 도착"></figure></div><div class="mark"></div><div class="txt"><h3>탁송</h3><p>새 차가 매장으로 바로 들어옵니다.</p></div></li>
+    <li class="step"><div class="pics"><figure data-slot="step-inspection-gauge" data-art="gauge" data-alt="도막측정기"></figure><figure data-slot="step-inspection-thermal" data-art="thermal" data-alt="열화상카메라"></figure></div><div class="mark"></div><div class="txt"><h3>신차검수 25~30항목</h3><p>도막측정기로 도장 두께를 재서 기준치 100~200㎛와 비교합니다. 열화상카메라로는 열선이 제대로 작동하는지 봅니다.</p></div></li>
+    <li class="step"><div class="pics"><figure data-slot="step-cutting" data-art="cut" data-alt="컴퓨터 재단"></figure></div><div class="mark"></div><div class="txt"><h3>컴퓨터 재단</h3><p>차종에 맞춘 도면으로 필름을 자릅니다.</p></div></li>
+    <li class="step"><div class="pics"><figure data-slot="step-install" data-art="squeegee" data-alt="대표 시공"></figure></div><div class="mark"></div><div class="txt"><h3>1인 대표 책임 시공</h3><p>상담한 대표가 직접 붙이고 마감까지 봅니다.</p></div></li>
+    <li class="step"><div class="pics"><figure data-slot="step-handover" data-art="nose" data-alt="출고"></figure></div><div class="mark"></div><div class="txt"><h3>출고</h3><p>피톤치드 연무소독까지 마치고 차를 돌려드립니다.</p></div></li>
+  </ol>
+</section>
+
+<section class="tube" id="channels">
+  <h2>더 보고 싶으면</h2>
+  <div class="grid">
+    <ul class="chan">
+      <li><a href="https://www.youtube.com/@v2tint" target="_blank" rel="noopener"><b>유튜브 @v2tint</b><small>영상 125개, 구독 304명</small><em>보기</em></a></li>
+      <li><a href="https://blog.naver.com/bikeboyz" target="_blank" rel="noopener"><b>네이버 블로그</b><small>573글, 구독 250</small><em>보기</em></a></li>
+      <li><a href="https://www.instagram.com/v2.tint/" target="_blank" rel="noopener"><b>인스타그램 @v2.tint</b><small>133글, 팔로워 243명</small><em>보기</em></a></li>
+      <li><a href="https://m.oh-car.co.kr/goods/shop.php?scmNo=557" target="_blank" rel="noopener"><b>오늘의카</b><small>후기 82건</small><em>보기</em></a></li>
+      <li><p><b>숨고</b><small>평점 5.0, 후기 6건</small></p></li>
+      <li><p><b>당근</b><small>후기 4건, 단골 40</small></p></li>
+    </ul>
+    <!-- 실제 영상 썸네일 교체 슬롯: video-main, video-1 ~ video-4 -->
+    <div class="clips" id="clips"></div>
+  </div>
+</section>
+
+<section class="brands" id="brands">
+  <h2>취급 브랜드</h2>
+  <dl>
+    <div><dt>루마버텍스</dt><dd>1100, 900, 700, 매버릭, 500</dd></div>
+    <div><dt>하버캠프</dt><dd>세라믹본드</dd></div>
+    <div><dt>솔라가드</dt><dd>볼텍스IR, 클리어쉴드 PPF</dd></div>
+    <div><dt>파나픽셀</dt><dd>UB</dd></div>
+    <div><dt>고스트</dt><dd>세라믹PLUS, 울트라 PPF</dd></div>
+    <div><dt>레인보우</dt><dd>V90, I90</dd></div>
+    <div><dt>후퍼옵틱, 티나인, 틴트어카, 더스미스</dt><dd>틴팅 필름</dd></div>
+    <div><dt>리코쉴드</dt><dd>R1 PPF</dd></div>
+    <div><dt>브릴라 리치, 오닉스 10H</dt><dd>유리막 코팅</dd></div>
+    <div><dt>르메리트</dt><dd>전동선쉐이드, KC인증</dd></div>
+  </dl>
+</section>
+
+<section class="visit" id="visit">
+  <!-- 실제 시공 사진 교체 슬롯: shop-exterior (16:10) -->
+  <figure class="out" data-slot="shop-exterior" data-art="shop" data-alt="매장 외관 사진"></figure>
+  <div class="txt">
+    <h2>오시는 길</h2>
+    <dl>
+      <div><dt>주소</dt><dd>경기 화성시 만세구 남양읍 역골동로 41, 1층&nbsp;101호<small>지번 남양리 2050-14</small></dd></div>
+      <div><dt>영업시간</dt><dd>월~금 09:00~19:00<br>토 09:00~13:00, 일 휴무<small>채널마다 표기가 달라 확정 예정입니다. 오시기 전에 확인해 주세요.</small></dd></div>
+      <div><dt>전화</dt><dd><a href="tel:010-9648-0784">010-9648-0784</a></dd></div>
+    </dl>
+    <a class="link" href="https://m.place.naver.com/place/1333435410" target="_blank" rel="noopener">네이버 지도에서 보기</a>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <h2>자주 묻는 질문</h2>
+  <div>
+    <details open><summary>신차검수는 정말 무료인가요?</summary><p>신차패키지나 틴팅을 맡기시면 무료입니다. 1~2시간 동안 25~30개 항목을 확인합니다.</p></details>
+    <details><summary>새 차를 매장으로 바로 보내도 되나요?</summary><p>네, 탁송으로 받아 검수부터 시작합니다. 받는 날짜는 카톡으로 먼저 맞춰 주세요.</p></details>
+    <details><summary>가격은 얼마인가요?</summary><p>테슬라 틴팅은 2026년 10월 이벤트 참고가로 필름에 따라 59만 원에서 130만 원입니다. 정가와 다른 차종, 추가 시공 금액은 상담에서 확정합니다.</p></details>
+    <details><summary>블랙박스나 보험수리도 되나요?</summary><p>네, 블랙박스와 보조배터리 장착, 보험수리도 함께 맡기실 수 있습니다.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <h2>차종만 알려주세요</h2>
+  <div class="acts" id="footacts"><a class="btn" href="https://pf.kakao.com/_xlPwyxj/chat" target="_blank" rel="noopener">카카오톡 1:1 상담</a><a class="link" href="tel:010-9648-0784">010-9648-0784</a></div>
+  <div class="info"><b>브이투틴트 (V2TINT)</b><span>대표 장성희</span><span>사업자등록번호 809-64-00428</span><span>경기 화성시 만세구 남양읍 역골동로 41, 1층&nbsp;101호</span><span>2022년 4월 오픈</span></div>
+</footer>
+<div class="bar" id="bar"><p><b>브이투틴트</b> 화성 남양 틴팅·신차패키지</p><a class="call" href="tel:010-9648-0784">전화하기</a><a class="visitlink" href="https://m.booking.naver.com/booking/5/bizes/622129/items/4202228" target="_blank" rel="noopener">네이버 방문상담 예약</a><a class="btn" href="https://pf.kakao.com/_xlPwyxj/chat" target="_blank" rel="noopener">카카오톡 1:1 상담</a></div>
+
+<script>
+/* ───────── 여기만 고치면 됩니다 ───────── */
+
+/* 실제 시공 사진 교체 슬롯
+   따옴표 안에 이미지 주소를 넣으면 그 자리 그림이 사진으로 바뀝니다 */
+const PHOTOS = {
+  'archive-all': '', 'archive-tint': '', 'archive-inspect': '', // 분류별 대표 사진 (16:10)
+  'archive-ppf': '', 'archive-shade': '', 'archive-tesla': '',  // 16:10
+  'step-delivery': '',           // 1:1
+  'step-inspection-gauge': '',   // 3:4
+  'step-inspection-thermal': '', // 1:1
+  'step-cutting': '',            // 4:5
+  'step-install': '',            // 3:4
+  'step-handover': '',           // 1:1
+  'video-main': '',              // 2:1
+  'video-1': '', 'video-2': '', 'video-3': '', 'video-4': '', // 3:4
+  'shop-exterior': ''            // 16:10
+};
+
+/* 숫자: 오픈 전에 최신 값으로 */
+const REVIEWS = 834;
+const WORDS = [['친절', 143], ['꼼꼼', 119], ['설명', 118], ['신속', 96], ['합리', 95]];
+
+/* 영상: id 에 유튜브 영상 ID(주소의 v= 뒤 11자리)를 넣으면 썸네일과 링크가 자동으로 바뀝니다 */
+const VIDEOS = [
+  { slot: 'video-main', id: '', title: '유튜브 채널에서 최근 영상 보기', url: 'https://www.youtube.com/@v2tint', art: 'glass' },
+  { slot: 'video-1', id: '', title: 'K7 프리미어, 티나인 V100', url: 'https://m.oh-car.co.kr/movie/view.php?moId=4529', art: 'nose' },
+  { slot: 'video-2', id: '', title: '그랜저 GN7, 틴트어카 포시즌', url: 'https://m.oh-car.co.kr/movie/view.php?moId=4492', art: 'shoulder' },
+  { slot: 'video-3', id: '', title: '니로 하이브리드, 틴트어카 고스트', url: 'https://m.oh-car.co.kr/movie/view.php?moId=4525', art: 'squeegee' },
+  { slot: 'video-4', id: '', title: '투싼 NX4 하이브리드', url: 'https://m.oh-car.co.kr/movie/view.php?moId=4512', art: 'cut' }
+];
+
+/* 작업 기록: 공개된 작업 글에서 옮긴 것만 넣습니다.
+   vlt 는 전면 / 1열 / 2열·후면 투과율(%), 원문에 없으면 null
+   tag: tint 틴팅, inspect 신차검수, ppf PPF·코팅, shade 전동선쉐이드, tesla 테슬라 (여러 개는 띄어쓰기) */
+const LOGS = [
+  { car: '모델Y 주니퍼', sub: '', work: '솔라가드 볼텍스IR, 생활보호 PPF', vlt: [30, 15, 15], tag: 'tint ppf tesla', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1001029303' },
+  { car: '모델3 하이랜드', sub: '스탠다드', work: '파나픽셀 UB, 본넷 PPF', vlt: [50, 40, 30], tag: 'tint ppf tesla', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1001029773' },
+  { car: '제네시스 GV70', sub: '배링블루', work: '솔라가드 볼텍스IR, 도어 전체 PPF, 신차검수', vlt: [30, 15, 5], tag: 'tint inspect ppf', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1001029894' },
+  { car: '모델3 하이랜드', sub: '퀵실버', work: '하버캠프 세라믹본드, 본넷 PPF, 유리막', vlt: [40, 20, 20], tag: 'tint ppf tesla', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1001029486' },
+  { car: '그랜저 GN7', sub: '어비스블랙펄', work: '신차검수, 인수 거부까지 간 사례', vlt: null, tag: 'inspect', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000133532' },
+  { car: 'BMW M440i', sub: '', work: '루마버텍스 900, 본넷과 앞범퍼 PPF', vlt: [50, 15, 15], tag: 'tint ppf', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000367063' },
+  { car: '모델 YL', sub: '', work: '르메리트 전동선쉐이드 (블로그에 기록)', vlt: null, tag: 'shade tesla', url: 'https://blog.naver.com/bikeboyz' },
+  { car: '모델Y 주니퍼', sub: '다이아몬드 블랙', work: '루마버텍스 900, 생활보호 PPF', vlt: [30, 15, 5], tag: 'tint ppf tesla', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1001029465' },
+  { car: '그랜저 GN7', sub: '어비스블랙펄', work: '전체 무광 PPF', vlt: null, tag: 'ppf', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000132990' },
+  { car: '싼타페 MX5 하이브리드', sub: '마그네틱그레이', work: '신차검수, 루마버텍스 900', vlt: null, tag: 'tint inspect', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000127573' },
+  { car: '도요타 MR-S', sub: '', work: '하버캠프 세라믹본드', vlt: [70, 70, 70], tag: 'tint', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000129317' },
+  { car: '모델Y 주니퍼', sub: '', work: '루마버텍스 900, 본넷 PPF, 블랙박스', vlt: [30, 15, 5], tag: 'tint ppf tesla', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1001029266' },
+  { car: '제네시스 G70', sub: '바트나그레이', work: '신차검수, 신차패키지', vlt: null, tag: 'inspect', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000129233' },
+  { car: '모델Y 주니퍼', sub: '', work: '레인보우 I90', vlt: null, tag: 'tint tesla', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000657810' },
+  { car: '카니발 KA4', sub: '', work: '루마버텍스 900', vlt: null, tag: 'tint', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1001029416' },
+  { car: '제네시스 G80', sub: '한라산그린', work: '하버캠프 세라믹본드와 베스트본드 조합', vlt: null, tag: 'tint', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000131737' },
+  { car: '아반떼 CN7 하이브리드', sub: '아마존그레이', work: '신차검수', vlt: null, tag: 'inspect', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000134362' },
+  { car: '모델Y 주니퍼', sub: '', work: '루마 매버릭', vlt: null, tag: 'tint tesla', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000857606' },
+  { car: '아이오닉5 롱레인지', sub: '에코트로닉 그레이펄', work: '레인보우 V90, 신차패키지', vlt: null, tag: 'tint', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000127615' },
+  { car: '그랜저 하이브리드', sub: '2026년형', work: '틴트어카 포시즌블랙', vlt: null, tag: 'tint', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000676519' },
+  { car: '그랜저 GN7 하이브리드', sub: '어비스블랙펄', work: '신차검수', vlt: null, tag: 'inspect', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000132622' },
+  { car: '제네시스 GV70 2.5T', sub: '마칼루 그레이', work: '루마버텍스 900', vlt: null, tag: 'tint', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000264506' },
+  { car: '셀토스', sub: '그래비티 그레이', work: '티나인 R100', vlt: null, tag: 'tint', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000128004' },
+  { car: '모델Y 주니퍼', sub: '', work: '솔라가드 볼텍스IR', vlt: null, tag: 'tint tesla', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000843730' },
+  { car: '제네시스 G80 스포츠', sub: '본드실버', work: '루마버텍스', vlt: null, tag: 'tint', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000130524' },
+  { car: '쏘나타 디 엣지 하이브리드', sub: '에어로 실버 매트', work: '레인보우 I90', vlt: null, tag: 'tint', url: 'https://m.oh-car.co.kr/goods/goods_view.php?goodsNo=1000128633' }
+];
+const TAGS = [['all', '전체', 'glass'], ['tint', '틴팅', 'squeegee'], ['inspect', '신차검수', 'gauge'], ['ppf', 'PPF·코팅', 'nose'], ['shade', '전동선쉐이드', 'roof'], ['tesla', '테슬라', 'shoulder']];
+
+/* ───────── 아래는 동작 코드 ───────── */
+/* 사진이 들어오기 전까지 보이는 스튜디오 플레이스홀더 */
+const ART = (() => {
+  let n = 0;
+  const wrap = (body, defs = '') => { n++; return `<svg class="art" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs>
+    <linearGradient id="w${n}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1c1f"/><stop offset=".62" stop-color="#26292d"/><stop offset=".63" stop-color="#17191b"/><stop offset="1" stop-color="#0f1012"/></linearGradient>
+    <linearGradient id="s${n}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".35" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="g${n}" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#6b7177"/><stop offset=".5" stop-color="#33373b"/><stop offset="1" stop-color="#1b1d20"/></linearGradient>
+    <filter id="b${n}" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>${defs}</defs>
+    <rect width="800" height="600" fill="url(#w${n})"/>${body.replaceAll('$', n)}</svg>`; };
+  const bar = (x, y, w, h = 7) => `<rect x="${x}" y="${y}" width="${w}" height="${h * 5}" rx="${h}" fill="#fff" opacity=".22" filter="url(#b$)"/><rect x="${x}" y="${y + h}" width="${w}" height="${h}" rx="${h / 2}" fill="#f5f4f1" opacity=".92"/>`;
+  return {
+    /* 조명 아래 차 어깨선 */
+    shoulder: () => wrap(`${bar(120, 70, 560)}
+      <path d="M-20 420C120 300 250 262 430 258C600 254 720 290 820 340V620H-20Z" fill="#0c0d0e"/>
+      <path d="M-20 420C120 300 250 262 430 258C600 254 720 290 820 340" fill="none" stroke="url(#s$)" stroke-width="5"/>
+      <path d="M-20 470C160 372 330 336 520 338C650 340 750 362 820 390" fill="none" stroke="url(#s$)" stroke-width="16" opacity=".13"/>
+      <path d="M150 316C250 212 330 176 452 174C570 173 640 214 704 272C560 246 330 252 150 316Z" fill="url(#g$)" opacity=".75"/>`),
+    /* 정면, 눈매만 켜진 차 */
+    nose: () => wrap(`${bar(210, 60, 380)}<path d="M90 620V400C96 340 130 312 190 296C240 200 280 178 400 178C520 178 560 200 610 296C670 312 704 340 710 400V620Z" fill="#0c0d0e"/>
+      <path d="M218 290C258 212 292 198 400 198C508 198 542 212 582 290C470 276 330 276 218 290Z" fill="url(#g$)" opacity=".8"/>
+      <path d="M190 296C300 268 500 268 610 296" fill="none" stroke="url(#s$)" stroke-width="4"/><path d="M250 330C330 312 470 312 550 330" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="10"/>
+      <g fill="#fff"><path d="M122 366L236 384V394L124 380Z"/><path d="M678 366L564 384V394L676 380Z"/></g><g fill="#fff" opacity=".35" filter="url(#b$)"><path d="M112 350L246 376V410L114 396Z"/><path d="M688 350L554 376V410L686 396Z"/></g>
+      <path d="M250 480H550" stroke="#fff" stroke-opacity=".14" stroke-width="3"/>`),
+    /* 필름이 반쯤 붙은 옆유리 */
+    glass: () => wrap(`<path d="M70 470C150 300 250 150 400 118H640C690 118 712 160 724 250L742 470Z" fill="#9aa0a5"/>
+      <path d="M70 470C150 300 250 150 400 118H470L392 470Z" fill="#c9cccd" opacity=".55"/>
+      <path d="M470 118H640C690 118 712 160 724 250L742 470H392Z" fill="#17191c"/>
+      <path d="M470 118L392 470" stroke="#f5f4f1" stroke-width="3" opacity=".9"/>
+      <path d="M470 118C452 210 430 300 392 470L352 452C392 330 430 220 470 118Z" fill="#f5f4f1" opacity=".5"/>
+      <path d="M560 118L500 470H548L604 118Z" fill="#fff" opacity=".06"/>
+      <path d="M70 470C150 300 250 150 400 118H640C690 118 712 160 724 250L742 470Z" fill="none" stroke="#08090a" stroke-width="16"/>
+      <rect y="478" width="800" height="122" fill="#0b0c0d"/><rect y="478" width="800" height="3" fill="#fff" opacity=".3"/>`),
+    /* 불 켜진 작업장 입구 */
+    shop: () => wrap(`<rect width="800" height="600" fill="#131416"/><rect y="470" width="800" height="130" fill="#1d1f22"/>
+      <rect x="150" y="190" width="430" height="280" fill="#d9dad8"/><path d="M150 470H580L690 600H40Z" fill="#d9dad8" opacity=".2"/>
+      <rect x="150" y="190" width="430" height="46" fill="#8f9498"/><path d="M150 201H580M150 212H580M150 223H580" stroke="#6d7276" stroke-width="2"/>
+      ${bar(200, 252, 330, 5)}
+      <path d="M232 470V404C236 380 262 374 280 348C292 330 306 324 366 324C426 324 440 330 452 348C470 374 496 380 500 404V470Z" fill="#131416"/><path d="M290 362C300 342 312 338 366 338C420 338 432 342 442 362L450 376H282Z" fill="#3c4145"/>
+      <rect x="250" y="404" width="46" height="7" rx="3" fill="#fff"/><rect x="436" y="404" width="46" height="7" rx="3" fill="#fff"/>
+      <rect x="624" y="250" width="92" height="220" fill="#2b2e32"/><rect x="632" y="258" width="76" height="212" fill="#8f9498" opacity=".35"/>
+      <rect x="150" y="112" width="430" height="46" fill="#24272a"/>`),
+    /* 도장면 위 도막측정기 */
+    gauge: () => wrap(`<path d="M-20 330C200 250 520 230 820 280V620H-20Z" fill="#3a3e42"/><path d="M-20 330C200 250 520 230 820 280" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3"/>
+      <path d="M-20 450C240 380 560 370 820 410" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="22"/>
+      <g transform="rotate(-9 420 300)"><rect x="340" y="110" width="156" height="262" rx="24" fill="#0c0d0e"/><rect x="340" y="110" width="156" height="262" rx="24" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2"/><rect x="360" y="136" width="116" height="92" rx="6" fill="#c4c8c6"/>
+      <path d="M378 184H458M378 202H430" stroke="#111214" stroke-width="7"/><circle cx="418" cy="282" r="24" fill="#2b2e32"/><rect x="390" y="372" width="56" height="26" fill="#1b1d20"/></g>
+      <ellipse cx="428" cy="416" rx="96" ry="12" fill="#000" opacity=".4"/>`),
+    /* 열화상 등온선 */
+    thermal: () => wrap(`<rect width="800" height="600" fill="#1b1d20"/>${[0,1,2,3,4,5,6].map(i => `<path transform="translate(${430 - 430 * (1 - i * .13)} ${290 - 290 * (1 - i * .13)}) scale(${1 - i * .13})" d="M60 330C40 150 210 40 420 50C640 60 780 170 750 330C720 500 560 560 380 545C200 530 80 480 60 330Z" fill="#f5f4f1" opacity="${.05 + i * .028}"/>`).join('')}
+      <path d="M400 290H460M430 260V320" stroke="#fff" stroke-width="3"/><path d="M60 110V60H110M690 60H740V110M740 490V540H690M110 540H60V490" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3"/>`),
+    /* 재단기 위 창문별 필름 도면 */
+    cut: () => wrap(`<rect width="800" height="600" fill="#33373b"/><path d="M60 -20L-20 620H820L740 -20Z" fill="#1a1c1f"/>
+      <g fill="none" stroke="#f5f4f1" stroke-width="3"><path d="M150 210C190 120 260 78 340 74H440V210Z"/><path d="M476 74H560C610 80 650 130 664 210H476Z"/><path d="M130 420C140 330 210 268 330 262H480C590 268 650 330 670 420C520 396 280 396 130 420Z" stroke-opacity=".6"/><path d="M230 548C240 490 300 462 400 462S560 490 572 548" stroke-opacity=".35"/></g>
+      <rect y="232" width="800" height="16" fill="#8f9498"/><rect x="508" y="206" width="64" height="66" rx="5" fill="#0c0d0e"/><rect x="532" y="272" width="16" height="16" fill="#f5f4f1"/>`),
+    /* 유리에 헤라로 물을 밀어내는 손 도구 */
+    squeegee: () => wrap(`<path d="M-20 0H820V600H-20Z" fill="#24272a"/><path d="M-20 130L560 -20H820V600H-20Z" fill="url(#g$)" opacity=".8"/>
+      <path d="M120 600L430 210L640 330L470 600Z" fill="#0c0d0e" opacity=".85"/><g transform="rotate(30 540 262)"><rect x="410" y="240" width="250" height="24" rx="4" fill="#f5f4f1"/><path d="M450 240L480 150H590L620 240Z" fill="#111214"/><rect x="502" y="40" width="66" height="116" rx="20" fill="#0a0b0c"/></g>
+      <g fill="#fff" opacity=".28">${[[120,220,7],[190,170,4],[250,260,9],[90,330,5],[300,150,5],[210,330,4],[330,60,6],[150,80,5],[60,140,4]].map(d => `<circle cx="${d[0]}" cy="${d[1]}" r="${d[2]}"/>`).join('')}</g>`),
+    /* 탁송차에서 내려오는 차 */
+    carrier: () => wrap(`<rect y="440" width="800" height="160" fill="#1f2225"/><path d="M-20 330H470L720 470H690L450 356H-20Z" fill="#8f9498"/><path d="M-20 330H470L720 470" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"/>
+      <circle cx="90" cy="440" r="44" fill="#0a0b0c"/><circle cx="90" cy="440" r="20" fill="#5f6569"/><circle cx="200" cy="440" r="44" fill="#0a0b0c"/><circle cx="200" cy="440" r="20" fill="#5f6569"/>
+      <path d="M70 322C64 270 84 250 150 236C200 180 240 164 320 164C390 164 420 190 462 238C520 248 540 266 536 322Z" fill="#d9dad8"/><path d="M178 236C216 194 250 182 316 182C376 182 402 204 432 238Z" fill="#17191c"/>
+      <circle cx="160" cy="318" r="35" fill="#0a0b0c"/><circle cx="160" cy="318" r="18" fill="#777d82"/><circle cx="438" cy="318" r="35" fill="#0a0b0c"/><circle cx="438" cy="318" r="18" fill="#777d82"/>`),
+    /* 유리 지붕을 반쯤 덮은 선쉐이드 (실내에서 올려다본 모습) */
+    roof: () => wrap(`<rect width="800" height="600" fill="#0d0e10"/><path d="M170 70H630L730 540H70Z" fill="#9aa0a5"/><path d="M170 70H630L650 164H150Z" fill="#c9cccd"/>
+      <path d="M150 164H650L690 352H110Z" fill="#3c4145"/><g stroke="#565c61" stroke-width="2">${[0,1,2,3,4,5,6].map(i => `<path d="M${146 - i * 5} ${188 + i * 23}H${654 + i * 5}"/>`).join('')}</g><path d="M108 352H692" stroke="#f5f4f1" stroke-width="9"/>
+      <path d="M300 352L240 540H330L380 352Z" fill="#fff" opacity=".16"/><path d="M170 70H630L730 540H70Z" fill="none" stroke="#050606" stroke-width="22"/>`),
+    /* 지도 */
+    map: () => wrap(`<rect width="800" height="600" fill="#dcdcd8"/><g stroke="#f5f4f1" fill="none"><path d="M-20 410C200 380 420 440 820 330" stroke-width="40"/><path d="M300 -20C330 200 380 380 360 620" stroke-width="26"/><path d="M-20 170L820 90M560 -20L640 620M110 -20L140 620" stroke-width="12"/></g><circle cx="368" cy="330" r="15" fill="#111214"/><circle cx="368" cy="330" r="5" fill="#f5f4f1"/>`)
+  };
+})();
+function fillSlots(root = document) {
+  root.querySelectorAll('[data-slot]').forEach(el => {
+    const url = PHOTOS[el.dataset.slot];
+    if (url) {
+      const img = new Image();
+      img.src = url; img.alt = el.dataset.alt || ''; img.decoding = 'async';
+      if (!el.hasAttribute('data-eager')) img.loading = 'lazy';
+      el.replaceChildren(img);
+    } else if (el.dataset.art) {
+      el.innerHTML = ART[el.dataset.art]() + (el.dataset.alt ? `<figcaption>${el.dataset.alt}</figcaption>` : '');
+    }
+  });
+}
+const $ = s => document.querySelector(s);
+
+/* 리뷰 한 건 = 옆유리 모양 한 칸 */
+function cells(el, count, color, step) {
+  const cs = getComputedStyle(el), w = el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  step = w / Math.floor(w / step + .001);
+  const rowH = step / 1.35, cols = Math.round(w / step), rows = Math.ceil(count / cols), cw = step * .76, ch = rowH * .7;
+  let d = '';
+  for (let i = 0; i < count; i++) { const x = (i % cols) * step, y = Math.floor(i / cols) * rowH; d += `M${x.toFixed(1)} ${(y + ch).toFixed(1)}l${(cw * .3).toFixed(1)} ${(-ch).toFixed(1)}h${(cw * .7).toFixed(1)}v${ch.toFixed(1)}z`; }
+  el.innerHTML = `<svg viewBox="0 0 ${w} ${(rows * rowH).toFixed(1)}" aria-hidden="true"><path d="${d}" fill="${color}"/></svg>`;
+}
+$('#wordlist').innerHTML = WORDS.map(([w, n]) => `<div class="word"><h3>${w}</h3><div class="cells" data-n="${n}"></div><span class="num">${n}</span></div>`).join('');
+function drawCells() {
+  const wide = innerWidth > 860;
+  cells($('#field'), REVIEWS, '#111214', wide ? $('#field').clientWidth / 70 : 12);
+  document.querySelectorAll('.word .cells').forEach(c => cells(c, +c.dataset.n, '#ffffff', wide ? c.clientWidth / 48 : 12));
+}
+
+const PANES = ['M250 184C294 142 340 106 381 84L395 87C356 114 314 150 278 189Z', 'M290 188C328 150 370 118 407 94C438 79 486 72 536 71L546 177C462 180 372 184 290 188Z', 'M556 71C640 73 716 88 782 118C812 132 838 146 856 157C784 170 672 175 564 177Z'];
+const pane = v => `<div class="pane">${v ? `<svg viewBox="248 60 612 138" aria-hidden="true">${PANES.map((d, i) => `<path d="${d}" fill="#c3c7c8"/><path d="${d}" fill="#0a0b0c" opacity="${(1 - v[i] / 100 * .95).toFixed(2)}"/>`).join('')}</svg><p class="vlt"><span class="vh">전면, 1열, 2열·후면 투과율 </span>${v.join(' / ')}%</p>` : ''}</div>`;
+let tag = 'all', open = false;
+const STEP = 9, hit = t => LOGS.filter(l => t === 'all' || l.tag.split(' ').includes(t));
+$('#total').textContent = LOGS.length;
+$('#filter').innerHTML = TAGS.map(([k, n]) => `<button type="button" data-tag="${k}" aria-pressed="false">${n}<span class="num">${hit(k).length}</span></button>`).join('');
+function archive() {
+  const list = hit(tag), show = open ? list : list.slice(0, STEP), t = TAGS.find(t => t[0] === tag);
+  $('#rows').innerHTML = show.map(l => `<article class="rec"><a href="${l.url}" target="_blank" rel="noopener"><h3>${l.car}${l.sub ? `<small>${l.sub}</small>` : ''}</h3><p>${l.work}</p>${pane(l.vlt)}</a></article>`).join('');
+  $('#more').hidden = show.length === list.length;
+  $('#more').textContent = `${list.length - show.length}건 더 보기`;
+  document.querySelectorAll('#filter button').forEach(b => b.setAttribute('aria-pressed', b.dataset.tag === tag));
+  $('#preview').innerHTML = `<figure data-slot="archive-${tag}" data-art="${t[2]}" data-alt="${tag === 'all' ? '대표 시공' : t[1]} 사진"></figure>`;
+  fillSlots($('#preview'));
+}
+$('#filter').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; tag = b.dataset.tag; open = false; archive(); const top = $('.arch').getBoundingClientRect().top; if (innerWidth > 860 && top < 0) scrollTo({ top: scrollY + top - 90 }); });
+$('#more').addEventListener('click', () => { open = true; archive(); });
+
+$('#clips').innerHTML = VIDEOS.map((v, i) => {
+  if (v.id) PHOTOS[v.slot] = PHOTOS[v.slot] || `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
+  return `<article class="clip${i ? '' : ' big'}"><a href="${v.id ? 'https://www.youtube.com/watch?v=' + v.id : v.url}" target="_blank" rel="noopener"><figure data-slot="${v.slot}" data-art="${v.art}"></figure><h3>${v.title}</h3></a></article>`;
+}).join('');
+
+archive(); fillSlots(); drawCells();
+document.fonts && document.fonts.ready.then(drawCells);
+let lastW = innerWidth;
+addEventListener('resize', () => { if (innerWidth !== lastW) { lastW = innerWidth; drawCells(); } });
+
+/* 하단 상담 바: 본문 상담 버튼이 화면에 없을 때만 */
+const seen = new Map(), io = new IntersectionObserver(es => { es.forEach(e => seen.set(e.target, e.isIntersecting)); $('#bar').classList.toggle('on', ![...seen.values()].some(Boolean)); });
+[$('#heroacts'), $('#footacts')].forEach(el => io.observe(el));
+</script>
+</body>
+</html>
